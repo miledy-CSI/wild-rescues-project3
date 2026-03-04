@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!--
+    File: faqs.html
+    Date: 2026-02-25
+  -->
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Get answers to our most frequently asked questions."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQs | Wild Rescues</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <a class="skip" href="#content">Skip to Content</a>
+
+    <header class="hero">
+      <img src="images/baby-hawk.jpg" alt="Rescued hawk" />
+    </header>
+
+    <nav id="nav-links">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="partnership.html">Partnership</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="faqs.html">FAQs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main id="content" class="faq-main">
+      <div id="questions">
+        <p onclick="showAnswer(0)">
+          How can I determine if a baby animal is an orphan?
+        </p>
+        <p onclick="showAnswer(1)">How can I tell if an animal has rabies?</p>
+        <p onclick="showAnswer(2)">
+          I found a baby bird that fell from its nest. Will the parents orphan
+          it if I touch it?
+        </p>
+        <p onclick="showAnswer(3)">How can I volunteer?</p>
+      </div>
+
+      <div id="answer">
+        <h2>Answer:</h2>
+        <p id="response"></p>
+      </div>
+    </main>
+
+    <footer>
+      <div class="copyright">
+        <p>&copy; Copyright 2021. All Rights Reserved.</p>
+        <p>contact@wildrescues.net</p>
+      </div>
+      <div class="social">
+        <a href="https://www.facebook.com" target="_blank" rel="noopener">
+          <img src="images/Facebook-logo.png"Facebook logo">
+        </a>
+        <a href="https://www.twitter.com" target="_blank" rel="noopener">
+          <img src="images/Twitter-logo.png"Twitter logo">
+        </a>
+      </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
